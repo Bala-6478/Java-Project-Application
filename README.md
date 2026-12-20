@@ -10,7 +10,7 @@ The command to run the code depends on the programming language or file type of 
 * javac filename.java  
 * java filenmae.java   
 --------     
-### JDK Version Check  :
+### JDK Version Check  : 
   
 #### * javac -version  
 
